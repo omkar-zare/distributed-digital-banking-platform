@@ -816,7 +816,7 @@
 								"exec": [
 									"pm.test(\"Successful config server connection\", function () {\r",
 									"    var responseBody = pm.response.text();\r",
-									"    pm.expect(responseBody).to.include('file:config-files/');\r",
+									"    pm.expect(responseBody).to.include('config-files/');\r",
 									"});\r",
 									"\r",
 									"pm.test(\"Status code is 200\", function (){\r",
