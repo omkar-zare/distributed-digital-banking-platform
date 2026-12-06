@@ -1,0 +1,7 @@
+data
+.idea
+*.iml
+target/
+.postman/
+postman/globals/
+PROJECT_MASTER_GUIDE.md
